@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GuessMyNUmber</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="head">
+      <button class="again-button">Again</button>
+      <div class="instruction">&lt;Between 1 and 20&gt;</div>
+    </header>
+    <section class="hero-section">
+      <h1>Guess My Number!</h1>
+      <div class="horizontal-line"><div class="question">?</div></div>
+    </section>
+
+    <section class="score-section">
+      <div class="score-inline-container">
+        <input class="score-input" type="number" />
+      </div>
+      <p class="message">Start guessing...</p>
+      <div class="score-inline-container">
+        <button class="check-button">Check!</button>
+      </div>
+
+      <div class="score-container">
+        <div>Score:<span class="score">0</span></div>
+        <div>Highscore:<span class="highscore">0</span></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
